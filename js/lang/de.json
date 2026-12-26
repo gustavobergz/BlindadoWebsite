@@ -10,6 +10,7 @@
   "index-question": "Wonach suchst du?",
   "btn-sobre": "Über mich",
   "btn-tutoriais": "Tutorials",
+  "btn-jogo": "Roblox-Spiel",
   "btn-doar": "Spenden",
   "btn-redes": "Soziale Medien",
   "tutoriais-heading": "TUTORIALS",
@@ -38,12 +39,5 @@
   "doar-paypal-title": "PayPal (International)",
   "doar-paypal-text": "Ideal für Zuschauer auf der ganzen Welt. Nutze PayPal, um sicher und schnell in deiner Währung zu unterstützen.",
   "doar-paypal-cta": "Mit PayPal spenden",
-  "doar-alert": "Sobald die Spende bestätigt ist, erscheint der Hinweis direkt im Stream. Danke für deine Unterstützung!",
-  "toss-frase": "Wirf deine Roblox-Freunde ins All!",
-  "toss-jogar": "JETZT SPIELEN",
-  "toss-gratis": "Kostenlos auf Roblox",
-  "toss-premio": "Hol dir 10.000 Gratis-Münzen",
-  "toss-copiar": "Kopieren",
-  "toss-copiado": "Kopiert!",
-  "toss-como": "Klicke im Spiel auf CODES und gib den Code ein. Nur für die ersten 1.000 Spieler!"
+  "doar-alert": "Sobald die Spende bestätigt ist, erscheint der Hinweis direkt im Stream. Danke für deine Unterstützung!"
 }
